@@ -7,25 +7,29 @@ const prettierrc = {
   plugins: [
     "prettier-plugin-organize-imports",
     "prettier-plugin-multiline-arrays",
-    "prettier-plugin-tailwindcss"
-  ]
+    "prettier-plugin-tailwindcss",
+  ],
 };
 
 function askQuestion(query) {
   const rl = readline.createInterface({
     input: process.stdin,
-    output: process.stdout
+    output: process.stdout,
   });
-  return new Promise(resolve => rl.question(query, ans => {
-    rl.close();
-    resolve(ans.trim().toLowerCase());
-  }));
+  return new Promise((resolve) =>
+    rl.question(query, (ans) => {
+      rl.close();
+      resolve(ans.trim().toLowerCase());
+    })
+  );
 }
 
 async function main() {
   // Verifica se o arquivo já existe
   if (existsSync(".prettierrc")) {
-    const answer = await askQuestion("⚠️ O arquivo .prettierrc já existe. Deseja sobrescrever? (y/n) ");
+    const answer = await askQuestion(
+      "⚠️ O arquivo .prettierrc já existe. Deseja sobrescrever? (y/n) "
+    );
     if (answer !== "y") {
       console.log("❌ Operação cancelada. Nenhuma alteração feita.");
       return;
@@ -49,7 +53,7 @@ async function main() {
     "prettier",
     "prettier-plugin-organize-imports",
     "prettier-plugin-multiline-arrays",
-    "prettier-plugin-tailwindcss"
+    "prettier-plugin-tailwindcss",
   ];
 
   console.log(`📦 Instalando dependências com ${packageManager}...`);
