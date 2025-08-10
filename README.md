@@ -3,7 +3,7 @@
 # Prettier Setup CLI
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Stars](https://img.shields.io/github/stars/your-username/your-repository?style=social)](https://github.com/raphaeleliass/prettier-setup-cli/stargazers)
+[![Stars](https://img.shields.io/github/stars/raphaeleliass/prettier-setup-cli?style=social)](https://github.com/raphaeleliass/prettier-setup-cli/stargazers)
 
 <em style="display: block; margin: 1rem auto; max-width: 600px; color: #666">
 A simple CLI to create a .prettierrc file with useful plugins and automatically install all the necessary dependencies. It works with npm, pnpm, and yarn.
