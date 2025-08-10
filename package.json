@@ -1,0 +1,19 @@
+{
+  "name": "prettier-setup-cli",
+  "version": "1.0.0",
+  "description": "CLI to create .prettierrc with plugins and install dependencies automatically (compatible with npm, pnpm and yarn)",
+  "bin": {
+    "prettier-setup-cli": "index.js"
+  },
+  "type": "module",
+  "keywords": [
+    "prettier",
+    "cli",
+    "formatter",
+    "pnpm",
+    "yarn",
+    "npm"
+  ],
+  "author": "Seu Nome",
+  "license": "MIT"
+}
